@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harbour Lights Bookshop is your cozy independent bookstore near the Toronto waterfront.">
+    <title>Harbour Lights Bookshop | Stories by the Shore</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Harbour Lights Bookshop</a>
+
+            <button id="menu-toggle" class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#visit">Visit Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Your next chapter starts here</p>
+                <h1>Stories by the shore</h1>
+                <p>Discover good books, meaningful connections,
+                    and a little magic by the waterfront.</p>
+                <a href="#books" class="btn">Browse Featured Books</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Your Neighborhood Bookshop</h2>
+                <p>Harbour Lights Bookshop is an independent bookstore
+                    nestled near the Toronto waterfront. We believe
+                    every book holds a new adventure and every reader
+                    belongs in our community.</p>
+
+                <p>From new and used books to notebooks, greeting cards,
+                    and thoughtful gifts, our shelves have something
+                    for everyone. Join us for local author talks,
+                    book clubs, and weekend story time.</p>
+            </div>
+        </section>
+
+<!-- Featured Books Section -->
+<section id="books" class="featured-books">
+    <div class="container">
+        <p class="eyebrow">Discover your next adventure</p>
+        <h2>Featured Books</h2>
+        <p class="section-intro">
+            Carefully selected stories for curious minds of all ages.
+        </p>
+
+        <div class="book-grid">
+
+            <article class="book-card">
+                <div class="book-cover midnight">
+                    <span>The Midnight Garden</span>
+                </div>
+                <div class="book-info">
+                    <p class="category">Fiction</p>
+                    <h3>The Midnight Garden</h3>
+                    <p>A mysterious garden holds secrets that
+                        only reveal themselves after dark.</p>
+                    <p class="price">$18.99</p>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <div class="book-cover lake">
+                    <span>Notes from the Lake</span>
+                </div>
+                <div class="book-info">
+                    <p class="category">Memoir</p>
+                    <h3>Notes from the Lake</h3>
+                    <p>A heartfelt reflection on life, family,
+                        and finding peace by the water.</p>
+                    <p class="price">$21.50</p>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <div class="book-cover design">
+                    <span>Tiny Space, Big Ideas</span>
+                </div>
+                <div class="book-info">
+                    <p class="category">Home &amp; Design</p>
+                    <h3>Tiny Space, Big Ideas</h3>
+                    <p>Creative inspiration for transforming
+                        small spaces into beautiful homes.</p>
+                    <p class="price">$24.00</p>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <div class="book-cover explorer">
+                    <span>The Young Explorer's Atlas</span>
+                </div>
+                <div class="book-info">
+                    <p class="category">Children's</p>
+                    <h3>The Young Explorer's Atlas</h3>
+                    <p>An exciting journey around the world
+                        for young and adventurous readers.</p>
+                    <p class="price">$16.75</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- Upcoming Events Section -->
+<section id="events" class="events">
+    <div class="container">
+        <p class="eyebrow">More than a bookstore</p>
+        <h2>Upcoming Events</h2>
+        <p class="section-intro">
+            Come together, share stories, and connect with
+            your local community.
+        </p>
+
+        <div class="event-filters">
+            <button type="button" class="filter-btn active"
+                data-filter="all" aria-pressed="true">All Events</button>
+
+            <button type="button" class="filter-btn"
+                data-filter="adults" aria-pressed="false">Adults</button>
+
+            <button type="button" class="filter-btn"
+                data-filter="families" aria-pressed="false">Families</button>
+        </div>
+
+        <div class="event-grid">
+
+            <article class="event-card" data-audience="adults">
+                <p class="event-tag">Adults</p>
+                <h3>Local Author Night</h3>
+                <p class="event-time">Thursday at 7:00 PM</p>
+                <p>Meet local writers, discover new stories,
+                    and enjoy an evening of conversation.</p>
+            </article>
+
+            <article class="event-card" data-audience="families">
+                <p class="event-tag">Families</p>
+                <h3>Saturday Story Time</h3>
+                <p class="event-time">Saturday at 10:30 AM</p>
+                <p>Bring the little ones for a morning
+                    filled with imagination and storytelling.</p>
+            </article>
+
+            <article class="event-card" data-audience="adults">
+                <p class="event-tag">Adults</p>
+                <h3>Community Book Club</h3>
+                <p class="event-time">Sunday at 2:00 PM</p>
+                <p>Share your thoughts, discover new perspectives,
+                    and connect with fellow book lovers.</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- Book Recommendation Section -->
+<section id="recommendation" class="recommendation">
+    <div class="container">
+        <p class="eyebrow">A little literary magic</p>
+        <h2>Not sure what to read next?</h2>
+
+        <p>Let us help you discover your next favorite book.</p>
+
+        <button type="button" id="recommend-btn" class="btn">
+            Find Me a Book
+        </button>
+
+        <p id="recommendation-result" role="status"></p>
+    </div>
+</section>
+
+<!-- Visit Us and Contact Section -->
+<section id="visit" class="visit">
+    <div class="container">
+        <div class="visit-grid">
+
+            <div class="visit-info">
+                <p class="eyebrow">We would love to see you</p>
+                <h2>Visit Us</h2>
+
+                <h3>Our Location</h3>
+                <address>
+                    215 Harbourfront Avenue<br>
+                    Toronto, ON
+                </address>
+
+                <h3>Opening Hours</h3>
+                <ul class="hours">
+                    <li>Monday–Friday: 10:00 AM – 7:00 PM</li>
+                    <li>Saturday: 9:00 AM – 6:00 PM</li>
+                    <li>Sunday: 11:00 AM – 5:00 PM</li>
+                </ul>
+
+                <h3>Contact Information</h3>
+                <p>
+                    Phone:
+                    <a href="tel:+14165550184">416-555-0184</a>
+                </p>
+                <p>
+                    Email:
+                    <a href="mailto:hello@harbourlightsbooks.ca">
+                        hello@harbourlightsbooks.ca
+                    </a>
+                </p>
+            </div>
+
+            <div class="contact">
+                <h2>Get in Touch</h2>
+                <p>Have a question? We'd love to hear from you.</p>
+
+                <form id="contact-form">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="How can we help?" required></textarea>
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                    <p id="form-status" role="status"></p>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Harbour Lights Bookshop.</p>
+        <p>Stories by the shore.</p>
+    </footer>
+
+</body>
+</html>
